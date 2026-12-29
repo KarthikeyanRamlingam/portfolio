@@ -75,7 +75,7 @@
       themeToggle.setAttribute('title', label);
     }
     if (themeColorMeta) {
-      themeColorMeta.setAttribute('content', dark ? '#0B0B0C' : '#FFFFFF');
+      themeColorMeta.setAttribute('content', dark ? '#0F0D0B' : '#FAF6EF');
     }
   }
 
@@ -300,6 +300,26 @@
     nav.classList.toggle('is-scrolled', window.scrollY > 8);
   }
 
+  /* Reading-progress bar along the bottom edge of the fixed nav */
+
+  const navProgress = doc.getElementById('navProgress');
+  let progressTicking = false;
+
+  function updateNavProgress() {
+    progressTicking = false;
+    if (!navProgress) return;
+    const docEl = doc.documentElement;
+    const scrollable = docEl.scrollHeight - window.innerHeight;
+    const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+    navProgress.style.width = (ratio * 100).toFixed(2) + '%';
+  }
+
+  function requestNavProgress() {
+    if (progressTicking) return;
+    progressTicking = true;
+    window.requestAnimationFrame(updateNavProgress);
+  }
+
   function jumpToInitialHash(hash) {
     const raw = (hash || window.location.hash || '').replace(/^#/, '');
     if (!raw || raw === 'home') {
@@ -388,10 +408,17 @@
   window.addEventListener('scroll', () => {
     updateNavShadow();
     requestScrollspy();
+    requestNavProgress();
   }, { passive: true });
 
-  window.addEventListener('resize', requestScrollspy);
-  window.addEventListener('orientationchange', requestScrollspy);
+  window.addEventListener('resize', () => {
+    requestScrollspy();
+    requestNavProgress();
+  });
+  window.addEventListener('orientationchange', () => {
+    requestScrollspy();
+    requestNavProgress();
+  });
 
   /* Initial hash landing (after fonts settle too, if the visitor hasn't navigated yet) */
 
@@ -416,6 +443,7 @@
   hashReady = true;
   updateNavShadow();
   updateScrollspy();
+  updateNavProgress();
 
   /* ----------------------------------------------------------
      4. Hero typewriter

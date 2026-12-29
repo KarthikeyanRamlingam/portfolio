@@ -1,5 +1,5 @@
 /* ==========================================================
-   PROJECTS — MONOCHROME ILLUSTRATION SHOWCASE + SITE CURSOR
+   PROJECTS — ILLUSTRATION SHOWCASE + SITE CURSOR
    - Spring scroll reveals (stiffness 80 / damping 10, staggered)
    - Blend-mode cursor follower, global across the whole page
      (stiffness 200 / damping 20)
