@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-labelledby="campusTitle campusDesc">
+  <title id="campusTitle">CampusResolve illustration</title>
+  <desc id="campusDesc">Black and white hand-drawn ink illustration of a university building topped with a graduation cap, support tickets, a chat bubble and a stopwatch.</desc>
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.021" numOctaves="2" seed="17" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <path id="spark" d="M0-16C2.2-4.5 4.5-2.2 16 0 4.5 2.2 2.2 4.5 0 16-2.2 4.5-4.5 2.2-16 0-4.5-2.2-2.2-4.5 0-16Z"/>
+  </defs>
+
+  <rect width="600" height="450" fill="#FFFFFF"/>
+
+  <g filter="url(#ink)" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Graduation cap -->
+    <path d="M194 62v12c0 16 14 26 34 26s34-10 34-26V62" fill="#FFFFFF" stroke-width="5"/>
+    <path d="M228 28L318 64L228 100L138 64Z" fill="#0A0A0A" stroke="#0A0A0A"/>
+    <circle cx="228" cy="64" r="4" fill="#FFFFFF" stroke="none"/>
+    <path d="M318 64c10 14 15 26 13 42" stroke-width="5"/>
+    <circle cx="331" cy="112" r="6" fill="#0A0A0A" stroke="none"/>
+
+    <!-- University building -->
+    <path d="M78 216L228 112L378 216Z" fill="#FFFFFF" stroke-width="6"/>
+    <circle cx="228" cy="176" r="22" fill="#FFFFFF" stroke-width="5"/>
+    <path d="M228 176v-12M228 176l8 8" stroke-width="4"/>
+    <rect x="88" y="216" width="280" height="20" rx="4" fill="#0A0A0A" stroke="#0A0A0A"/>
+    <rect x="96" y="236" width="264" height="112" fill="#FFFFFF" stroke-width="6"/>
+    <path d="M213 336v-46c0-10 8-18 18-18s18 8 18 18v46Z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="4"/>
+
+    <g>
+      <rect x="122" y="240" width="24" height="102" rx="8" fill="#FFFFFF" stroke-width="5"/>
+      <path d="M134 254v74" stroke-width="3"/>
+      <rect x="180" y="240" width="24" height="102" rx="8" fill="#FFFFFF" stroke-width="5"/>
+      <path d="M192 254v74" stroke-width="3"/>
+      <rect x="252" y="240" width="24" height="102" rx="8" fill="#FFFFFF" stroke-width="5"/>
+      <path d="M264 254v74" stroke-width="3"/>
+      <rect x="310" y="240" width="24" height="102" rx="8" fill="#FFFFFF" stroke-width="5"/>
+      <path d="M322 254v74" stroke-width="3"/>
+    </g>
+
+    <rect x="84" y="348" width="288" height="20" rx="6" fill="#0A0A0A" stroke="#0A0A0A"/>
+    <rect x="72" y="368" width="312" height="14" rx="7" fill="#FFFFFF" stroke-width="5"/>
+
+    <!-- Ground doodle -->
+    <path d="M34 406c24-8 44 6 68 0s46-4 70 4" stroke-width="4"/>
+    <path d="M150 420c16-4 28 2 42-2s28 2 42-2" stroke-width="3.5"/>
+
+    <!-- Support tickets -->
+    <g transform="rotate(-6 466 138)">
+      <rect x="382" y="100" width="168" height="84" rx="16" fill="#FFFFFF" stroke-width="5"/>
+    </g>
+    <g transform="rotate(5 466 152)">
+      <rect x="380" y="104" width="172" height="92" rx="16" fill="#FFFFFF" stroke-width="6"/>
+      <path d="M516 114v72" stroke-width="4" stroke-dasharray="4 9"/>
+      <circle cx="404" cy="134" r="12" fill="#0A0A0A" stroke="#0A0A0A"/>
+      <path d="M398 134l4 5 8-9" stroke="#FFFFFF" stroke-width="3.5"/>
+      <path d="M424 128h64M424 142h42" stroke-width="5"/>
+      <path d="M392 166h58M392 178h34" stroke-width="3.5"/>
+      <use href="#spark" transform="translate(534 144) scale(0.6)" fill="#0A0A0A" stroke="none"/>
+      <path d="M526 172h16" stroke-width="4"/>
+    </g>
+
+    <!-- Chat bubble -->
+    <g transform="rotate(-4 474 318)">
+      <rect x="398" y="264" width="156" height="86" rx="24" fill="#0A0A0A" stroke="#0A0A0A"/>
+      <path d="M424 348l-12 28 34-26Z" fill="#0A0A0A" stroke="#0A0A0A"/>
+      <circle cx="446" cy="307" r="7" fill="#FFFFFF" stroke="none"/>
+      <circle cx="476" cy="307" r="7" fill="#FFFFFF" stroke="none"/>
+      <circle cx="506" cy="307" r="7" fill="#FFFFFF" stroke="none"/>
+    </g>
+
+    <!-- Stopwatch -->
+    <circle cx="82" cy="94" r="36" fill="#FFFFFF" stroke-width="6"/>
+    <rect x="73" y="46" width="18" height="14" rx="5" fill="#FFFFFF"/>
+    <path d="M112 66l8-6" stroke-width="5"/>
+    <path d="M82 94V72M82 94l16 10" stroke-width="5"/>
+    <path d="M82 64v4M112 94h-4M82 124v-4M52 94h4" stroke-width="3.5"/>
+    <circle cx="82" cy="94" r="4.5" fill="#0A0A0A" stroke="none"/>
+  </g>
+
+  <!-- Doodles -->
+  <g fill="#0A0A0A">
+    <use href="#spark" transform="translate(556 46) scale(0.9)"/>
+    <use href="#spark" transform="translate(44 184) scale(0.7)"/>
+    <circle cx="280" cy="412" r="2.8"/><circle cx="296" cy="412" r="2.8"/><circle cx="312" cy="412" r="2.8"/>
+    <circle cx="280" cy="426" r="2.8"/><circle cx="296" cy="426" r="2.8"/><circle cx="312" cy="426" r="2.8"/>
+    <path d="M572 226v12M566 232h12" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

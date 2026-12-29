@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-labelledby="dayflowTitle dayflowDesc">
+  <title id="dayflowTitle">Dayflow HRMS illustration</title>
+  <desc id="dayflowDesc">Black and white hand-drawn ink illustration of an employee ID badge, a payslip receipt with coins, a stopwatch, an analytics bar chart and an approval card.</desc>
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.021" numOctaves="2" seed="9" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <path id="spark" d="M0-16C2.2-4.5 4.5-2.2 16 0 4.5 2.2 2.2 4.5 0 16-2.2 4.5-4.5 2.2-16 0-4.5-2.2-2.2-4.5 0-16Z"/>
+  </defs>
+
+  <rect width="600" height="450" fill="#FFFFFF"/>
+
+  <g filter="url(#ink)" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Lanyard -->
+    <path d="M246 8l46 88M354 8l-46 88" stroke-width="6"/>
+
+    <!-- ID badge -->
+    <rect x="190" y="116" width="220" height="286" rx="26" fill="#FFFFFF"/>
+    <rect x="280" y="88" width="40" height="36" rx="10" fill="#FFFFFF"/>
+    <circle cx="300" cy="101" r="5" fill="#0A0A0A" stroke="none"/>
+
+    <circle cx="300" cy="210" r="48" stroke-width="6"/>
+    <circle cx="300" cy="200" r="14" fill="#0A0A0A" stroke="none"/>
+    <path d="M272 242c4-18 16-27 28-27s24 9 28 27Z" fill="#0A0A0A" stroke="none"/>
+
+    <rect x="248" y="276" width="104" height="10" rx="5" fill="#0A0A0A" stroke="none"/>
+    <rect x="264" y="296" width="72" height="8" rx="4" fill="#0A0A0A" stroke="none"/>
+
+    <!-- Barcode -->
+    <path d="M228 328v44M236 328v44M248 328v44M254 328v44M262 328v44M274 328v44M280 328v44M292 328v44M298 328v44M306 328v44M318 328v44M324 328v44M332 328v44M344 328v44M350 328v44M360 328v44M368 328v44" stroke-width="3.5"/>
+    <path d="M236 328v44M262 328v44M280 328v44M306 328v44M332 328v44M350 328v44" stroke-width="7"/>
+
+    <!-- Stopwatch -->
+    <circle cx="106" cy="104" r="42" fill="#FFFFFF" stroke-width="6"/>
+    <rect x="94" y="48" width="24" height="18" rx="6" fill="#FFFFFF"/>
+    <path d="M106 66v8M106 104V80M106 104l20 12" stroke-width="5"/>
+    <path d="M106 70v6M136 104h-6M106 134v-6M76 104h6" stroke-width="3.5"/>
+    <path d="M140 70l8-8" stroke-width="5"/>
+
+    <!-- Payslip receipt -->
+    <path d="M56 164h112v186l-14 12-14-12-14 12-14-12-14 12-14-12-14 12-14-12-14 12-14-12-14 12-14-12Z" fill="#FFFFFF" stroke-width="5.5"/>
+    <rect x="72" y="182" width="60" height="10" rx="5" fill="#0A0A0A" stroke="none"/>
+    <path d="M72 216h50M72 244h50M72 272h50" stroke-width="4"/>
+    <circle cx="144" cy="216" r="8" stroke-width="4"/>
+    <circle cx="144" cy="244" r="8" stroke-width="4"/>
+    <circle cx="144" cy="272" r="8" fill="#0A0A0A" stroke="none"/>
+    <path d="M72 300h80" stroke-width="3.5" stroke-dasharray="6 8"/>
+    <path d="M90 322h62" stroke-width="6"/>
+
+    <!-- Coins -->
+    <circle cx="96" cy="154" r="20" fill="#FFFFFF"/>
+    <circle cx="60" cy="172" r="28" fill="#0A0A0A" stroke="#0A0A0A"/>
+    <circle cx="60" cy="172" r="19" stroke="#FFFFFF" stroke-width="3.5"/>
+    <use href="#spark" transform="translate(60 172) scale(0.5)" fill="#FFFFFF" stroke="none"/>
+
+    <!-- Analytics card -->
+    <rect x="432" y="86" width="130" height="156" rx="20" fill="#FFFFFF"/>
+    <path d="M450 108h38" stroke-width="5"/>
+    <path d="M450 222h94" stroke-width="4"/>
+    <rect x="456" y="178" width="14" height="44" rx="4" fill="#0A0A0A" stroke="none"/>
+    <rect x="478" y="156" width="14" height="66" rx="4" fill="#0A0A0A" stroke="none"/>
+    <rect x="500" y="132" width="14" height="90" rx="4" fill="#0A0A0A" stroke="none"/>
+    <rect x="522" y="168" width="14" height="54" rx="4" fill="#0A0A0A" stroke="none"/>
+
+    <!-- Approval card -->
+    <g transform="rotate(5 486 312)">
+      <rect x="412" y="262" width="150" height="104" rx="20" fill="#FFFFFF"/>
+      <circle cx="440" cy="296" r="13" fill="#0A0A0A" stroke="#0A0A0A"/>
+      <path d="M434 296l5 5 9-10" stroke="#FFFFFF" stroke-width="3.5"/>
+      <path d="M464 292h76M464 304h48" stroke-width="5"/>
+      <path d="M464 292h76" stroke-width="5"/>
+      <circle cx="440" cy="332" r="13" fill="#0A0A0A" stroke="#0A0A0A"/>
+      <path d="M434 332l5 5 9-10" stroke="#FFFFFF" stroke-width="3.5"/>
+      <path d="M464 328h62M464 340h36" stroke-width="5"/>
+    </g>
+
+    <!-- Ground doodle -->
+    <path d="M238 424c10 8 18-8 28 0s16 8 26 0 18-8 28 0" stroke-width="4"/>
+  </g>
+
+  <!-- Doodles -->
+  <g fill="#0A0A0A">
+    <circle cx="34" cy="28" r="2.8"/><circle cx="48" cy="28" r="2.8"/><circle cx="62" cy="28" r="2.8"/>
+    <circle cx="34" cy="42" r="2.8"/><circle cx="48" cy="42" r="2.8"/><circle cx="62" cy="42" r="2.8"/>
+    <circle cx="34" cy="56" r="2.8"/><circle cx="48" cy="56" r="2.8"/><circle cx="62" cy="56" r="2.8"/>
+    <use href="#spark" transform="translate(548 44) scale(0.9)"/>
+    <path d="M578 84v12M572 90h12" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <use href="#spark" transform="translate(44 404) scale(0.8)"/>
+  </g>
+</svg>

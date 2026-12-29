@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-labelledby="deepguardTitle deepguardDesc">
+  <title id="deepguardTitle">DeepGuard illustration</title>
+  <desc id="deepguardDesc">Black and white hand-drawn ink illustration of a face inside a scanner viewfinder dissolving into pixels, checked by a magnifying glass, a shield and a frequency waveform.</desc>
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="5" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <path id="spark" d="M0-16C2.2-4.5 4.5-2.2 16 0 4.5 2.2 2.2 4.5 0 16-2.2 4.5-4.5 2.2-16 0-4.5-2.2-2.2-4.5 0-16Z"/>
+  </defs>
+
+  <rect width="600" height="450" fill="#FFFFFF"/>
+
+  <g filter="url(#ink)" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Viewfinder frame -->
+    <rect x="88" y="72" width="262" height="304" rx="28" fill="#FFFFFF"/>
+
+    <!-- Corner scan brackets -->
+    <path d="M112 128v-16c0-4 3-7 7-7h16M326 128v-16c0-4-3-7-7-7h-16M112 320v16c0 4 3 7 7 7h16M326 320v16c0 4-3 7-7 7h-16" stroke-width="4.5"/>
+
+    <!-- Neck & shoulders -->
+    <path d="M202 288v24M228 288v24" stroke-width="4.5"/>
+    <path d="M164 368c6-24 22-40 44-44M284 368c-6-24-22-40-44-44" stroke-width="5"/>
+
+    <!-- Face -->
+    <path d="M174 180c0-42 18-64 44-64s44 22 44 64v38c0 36-17 62-44 72-27-10-44-36-44-72Z" fill="#FFFFFF" stroke-width="5"/>
+    <!-- Hair -->
+    <path d="M166 180c-6-50 18-82 52-82 32 0 54 24 52 68-10-16-22-24-38-26-8 12-26 16-42 14-10 6-17 15-24 26Z" fill="#0A0A0A"/>
+    <!-- Brows & eyes -->
+    <path d="M188 182c6-6 16-7 24-3M230 179c8-4 18-3 24 3" stroke-width="4"/>
+    <circle cx="200" cy="197" r="5" fill="#0A0A0A" stroke="none"/>
+    <circle cx="240" cy="197" r="5" fill="#0A0A0A" stroke="none"/>
+    <!-- Nose & mouth -->
+    <path d="M220 208c-2 9-4 16 2 20M204 250c8 8 20 8 28 0" stroke-width="4.5"/>
+
+    <!-- Pixel dissolve -->
+    <g stroke-width="4">
+      <rect x="258" y="162" width="12" height="12" fill="#0A0A0A" stroke="none"/>
+      <rect x="274" y="176" width="10" height="10" fill="#0A0A0A" stroke="none"/>
+      <rect x="258" y="194" width="14" height="14" fill="#FFFFFF"/>
+      <rect x="280" y="208" width="12" height="12" fill="#0A0A0A" stroke="none"/>
+      <rect x="262" y="226" width="10" height="10" fill="#FFFFFF"/>
+      <rect x="282" y="244" width="14" height="14" fill="#0A0A0A" stroke="none"/>
+      <rect x="264" y="264" width="10" height="10" fill="#0A0A0A" stroke="none"/>
+      <rect x="298" y="164" width="8" height="8" fill="#FFFFFF"/>
+      <rect x="300" y="194" width="10" height="10" fill="#FFFFFF"/>
+      <rect x="302" y="224" width="8" height="8" fill="#0A0A0A" stroke="none"/>
+      <rect x="300" y="260" width="8" height="8" fill="#FFFFFF"/>
+      <rect x="316" y="180" width="6" height="6" fill="#0A0A0A" stroke="none"/>
+      <rect x="318" y="240" width="6" height="6" fill="#0A0A0A" stroke="none"/>
+    </g>
+
+    <!-- Magnifying glass -->
+    <circle cx="360" cy="150" r="50" fill="#FFFFFF" stroke-width="6"/>
+    <path d="M396 186l36 36" stroke-width="11"/>
+    <rect x="341" y="131" width="15" height="15" fill="#0A0A0A" stroke="none"/>
+    <rect x="360" y="131" width="15" height="15" fill="#FFFFFF" stroke-width="4"/>
+    <rect x="341" y="150" width="15" height="15" fill="#FFFFFF" stroke-width="4"/>
+    <rect x="360" y="150" width="15" height="15" fill="#0A0A0A" stroke="none"/>
+
+    <!-- Shield -->
+    <path d="M120 292l44 16v34c0 30-20 50-44 62-24-12-44-32-44-62v-34Z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="6"/>
+    <path d="M100 344l14 14 28-30" stroke="#FFFFFF" stroke-width="7"/>
+
+    <!-- Frequency waveform card -->
+    <rect x="292" y="316" width="262" height="88" rx="18" fill="#FFFFFF"/>
+    <path d="M306 362h236" stroke-width="2.5" stroke-dasharray="4 9" opacity="0.55"/>
+    <path d="M310 362c10-28 20-28 30 0s20 28 30 0 20-28 30 0 20 28 30 0 20-28 30 0 20 28 30 0 18-20 26-6" stroke-width="5"/>
+  </g>
+
+  <!-- Doodles -->
+  <g fill="#0A0A0A">
+    <use href="#spark" transform="translate(536 70) scale(1.1)"/>
+    <use href="#spark" transform="translate(66 60) scale(0.72)"/>
+    <circle cx="30" cy="226" r="2.8"/><circle cx="44" cy="226" r="2.8"/><circle cx="58" cy="226" r="2.8"/>
+    <circle cx="30" cy="240" r="2.8"/><circle cx="44" cy="240" r="2.8"/><circle cx="58" cy="240" r="2.8"/>
+    <circle cx="30" cy="254" r="2.8"/><circle cx="44" cy="254" r="2.8"/><circle cx="58" cy="254" r="2.8"/>
+    <path d="M560 120v14M553 127h14" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <use href="#spark" transform="translate(530 432) scale(0.6)"/>
+  </g>
+</svg>

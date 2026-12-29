@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" role="img" aria-labelledby="pixpopTitle pixpopDesc">
+  <title id="pixpopTitle">PixPopCanvas illustration</title>
+  <desc id="pixpopDesc">Black and white hand-drawn ink illustration of a framed mountain picture, a paintbrush with an ink swash, a camera aperture and a before-and-after comparison card.</desc>
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <path id="spark" d="M0-16C2.2-4.5 4.5-2.2 16 0 4.5 2.2 2.2 4.5 0 16-2.2 4.5-4.5 2.2-16 0-4.5-2.2-2.2-4.5 0-16Z"/>
+    <clipPath id="scene">
+      <rect x="134" y="98" width="292" height="206" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <rect width="600" height="450" fill="#FFFFFF"/>
+
+  <g filter="url(#ink)" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Framed landscape -->
+    <rect x="118" y="82" width="324" height="238" rx="22" fill="#FFFFFF" stroke-width="6"/>
+    <g clip-path="url(#scene)">
+      <rect x="134" y="98" width="292" height="206" fill="#FFFFFF"/>
+      <circle cx="366" cy="146" r="27" fill="#0A0A0A" stroke="none"/>
+      <path d="M164 150c-2-10 8-18 18-14 4-12 22-12 26 0 10-2 18 6 16 14" stroke-width="4.5"/>
+      <path d="M134 268l80-98 46 54 56-70 86 114" stroke-width="6"/>
+      <path d="M198 190l12-10 8 8 10-10 10 10M292 172l12-10 8 8 10-10 10 10" stroke-width="4"/>
+      <path d="M134 304c48-40 96-34 140-14 44 20 94 14 152-26V304Z" fill="#FFFFFF" stroke-width="5.5"/>
+    </g>
+    <rect x="134" y="98" width="292" height="206" rx="12" stroke-width="3.5"/>
+
+    <!-- Aperture -->
+    <circle cx="84" cy="88" r="34" fill="#FFFFFF" stroke-width="6"/>
+    <circle cx="84" cy="88" r="16" stroke-width="4.5"/>
+    <path d="M84 72V54M100 80l16-9M100 96l16 9M84 104v18M68 96l-16 9M68 80l-16-9" stroke-width="4.5"/>
+
+    <!-- Before / after card -->
+    <g transform="rotate(-5 126 354)">
+      <rect x="48" y="302" width="156" height="104" rx="18" fill="#FFFFFF" stroke-width="6"/>
+      <rect x="60" y="314" width="58" height="80" rx="10" fill="#0A0A0A" stroke="#0A0A0A"/>
+      <path d="M68 382l14-20 11 11 8-9 12 18" stroke="#FFFFFF" stroke-width="4"/>
+      <rect x="134" y="314" width="58" height="80" rx="10" stroke-width="4.5"/>
+      <use href="#spark" transform="translate(163 354) scale(0.62)" fill="#0A0A0A" stroke="none"/>
+      <path d="M126 302v104" stroke-width="4.5" stroke-dasharray="7 8"/>
+      <circle cx="126" cy="354" r="11" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="4"/>
+    </g>
+
+    <!-- Ink swash -->
+    <path d="M322 412c14-18 30-24 46-14 10-14 28-16 40-6 12-10 30-8 40 4 8 10 4 20-8 22-20 6-36-2-52 2-22 6-48 4-66-8Z" fill="#0A0A0A" stroke="none"/>
+    <circle cx="504" cy="414" r="5" fill="#0A0A0A" stroke="none"/>
+    <circle cx="524" cy="400" r="4" fill="#0A0A0A" stroke="none"/>
+    <circle cx="478" cy="430" r="3.5" fill="#0A0A0A" stroke="none"/>
+
+    <!-- Paintbrush -->
+    <g transform="rotate(38 431 330)">
+      <rect x="420" y="232" width="22" height="118" rx="11" fill="#FFFFFF" stroke-width="6"/>
+      <path d="M422 262h18" stroke-width="4"/>
+      <rect x="414" y="350" width="34" height="24" rx="6" fill="#0A0A0A" stroke="#0A0A0A"/>
+      <path d="M416 374h30c2 18-4 34-15 44-11-10-17-26-15-44Z" fill="#0A0A0A" stroke="#0A0A0A"/>
+    </g>
+  </g>
+
+  <!-- Doodles -->
+  <g fill="#0A0A0A">
+    <use href="#spark" transform="translate(532 88) scale(1.3)"/>
+    <use href="#spark" transform="translate(54 224) scale(0.7)"/>
+    <use href="#spark" transform="translate(552 318) scale(0.7)"/>
+    <path d="M476 66v14M469 73h14" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M306 54v12M300 60h12" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <circle cx="232" cy="414" r="2.8"/><circle cx="248" cy="414" r="2.8"/><circle cx="264" cy="414" r="2.8"/>
+    <circle cx="232" cy="428" r="2.8"/><circle cx="248" cy="428" r="2.8"/><circle cx="264" cy="428" r="2.8"/>
+  </g>
+</svg>

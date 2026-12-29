@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 572" width="530" height="572" role="img" aria-labelledby="aboutTitle aboutDesc">
+  <title id="aboutTitle">Karthikeyan R portrait illustration</title>
+  <desc id="aboutDesc">Black and white hand-drawn ink illustration of Karthikeyan R as a smiling developer with round glasses, white headphones, a black hoodie and a coffee mug, waving in front of a bold black circle with code cards, a plant and a laptop around him.</desc>
+  <defs>
+    <filter id="aboutInk" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <path id="aboutSpark" d="M0-16C2.2-4.5 4.5-2.2 16 0 4.5 2.2 2.2 4.5 0 16-2.2 4.5-4.5 2.2-16 0-4.5-2.2-2.2-4.5 0-16Z"/>
+  </defs>
+
+  <g filter="url(#aboutInk)" stroke="#0A0A0A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+
+    <!-- bold ink backdrop -->
+    <circle cx="265" cy="250" r="196" fill="#0A0A0A"/>
+    <circle cx="265" cy="250" r="166" stroke="#FFFFFF" stroke-width="4.5" stroke-dasharray="0.1 14"/>
+
+    <!-- white doodles inside the ink circle -->
+    <g fill="#FFFFFF" stroke="none">
+      <use href="#aboutSpark" transform="translate(140 132) scale(1)"/>
+      <use href="#aboutSpark" transform="translate(396 128) scale(0.8)"/>
+      <use href="#aboutSpark" transform="translate(118 262) scale(0.65)"/>
+      <use href="#aboutSpark" transform="translate(408 330) scale(0.75)"/>
+      <use href="#aboutSpark" transform="translate(344 92) scale(0.55)"/>
+    </g>
+    <path d="M166 108v14M159 115h14M402 286v14M395 293h14" stroke="#FFFFFF" stroke-width="4.5"/>
+
+    <!-- mini terminal card -->
+    <g transform="translate(22 58) rotate(-6 58 46)">
+      <rect x="0" y="0" width="116" height="92" rx="14" fill="#FFFFFF"/>
+      <path d="M14 0H102A14 14 0 0 1 116 14V26H0V14A14 14 0 0 1 14 0Z" fill="#0A0A0A"/>
+      <circle cx="17" cy="13" r="3" fill="#FFFFFF" stroke="none"/>
+      <circle cx="29" cy="13" r="3" fill="#FFFFFF" stroke="none"/>
+      <circle cx="41" cy="13" r="3" fill="#FFFFFF" stroke="none"/>
+      <path d="M22 46l14 11-14 11" stroke-width="5.5"/>
+      <rect x="46" y="63" width="30" height="8" rx="3" fill="#0A0A0A" stroke="none"/>
+    </g>
+
+    <!-- potted plant -->
+    <g>
+      <path d="M58 506C40 470 28 438 34 408C58 422 68 462 66 504Z" fill="#FFFFFF"/>
+      <path d="M54 486C48 460 42 438 38 420" stroke-width="4"/>
+      <path d="M64 506C68 466 80 434 102 412C106 444 94 482 72 506Z" fill="#0A0A0A"/>
+      <path d="M74 488C82 464 90 442 98 424" stroke="#FFFFFF" stroke-width="4"/>
+      <path d="M36 512H88L80 558H44Z" fill="#0A0A0A"/>
+      <path d="M50 535H74" stroke="#FFFFFF" stroke-width="4.5"/>
+      <rect x="24" y="494" width="76" height="18" rx="8" fill="#0A0A0A"/>
+    </g>
+
+    <!-- small laptop -->
+    <g transform="translate(452 494) rotate(-5 40 30)">
+      <rect x="0" y="0" width="62" height="44" rx="8" fill="#FFFFFF"/>
+      <path d="M18 15L10 22L18 29M44 15L52 22L44 29M34 10L28 34" stroke-width="3.8"/>
+      <path d="M-10 44H72L80 56H-18Z" fill="#0A0A0A"/>
+      <path d="M24 50h12" stroke="#FFFFFF" stroke-width="4"/>
+    </g>
+
+    <!-- ==================== CHARACTER ==================== -->
+
+    <!-- torso with white halo so it pops off the ink circle -->
+    <path d="M265 338C316 338 362 362 392 402C428 448 440 502 440 546C440 559 430 567 418 567L112 567C100 567 90 559 90 546C90 502 102 448 138 402C168 362 214 338 265 338Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16"/>
+    <path d="M265 338C316 338 362 362 392 402C428 448 440 502 440 546C440 559 430 567 418 567L112 567C100 567 90 559 90 546C90 502 102 448 138 402C168 362 214 338 265 338Z" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="4"/>
+
+    <!-- neck -->
+    <rect x="238" y="278" width="54" height="74" fill="#FFFFFF"/>
+
+    <!-- hood rim -->
+    <path d="M196 378C200 346 232 328 265 328C298 328 330 346 334 378C318 362 294 354 265 354C236 354 212 362 196 378Z" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="4.5"/>
+
+    <!-- drawstrings -->
+    <path d="M250 372C246 396 248 418 242 442M280 372C284 396 282 418 288 440" stroke="#FFFFFF" stroke-width="5"/>
+    <circle cx="242" cy="446" r="4.5" fill="#FFFFFF" stroke="none"/>
+    <circle cx="288" cy="444" r="4.5" fill="#FFFFFF" stroke="none"/>
+
+    <!-- hoodie linework -->
+    <path d="M192 540C226 519 304 519 338 540" stroke="#FFFFFF" stroke-width="4.5"/>
+    <path d="M120 508C116 522 115 536 116 550M406 508C410 522 411 536 410 550" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M345 464L335 474L345 484M361 464L371 474L361 484M356 460L348 488" stroke="#FFFFFF" stroke-width="5"/>
+
+    <!-- left arm + coffee mug -->
+    <path d="M124 440C104 466 104 492 132 486C140 484 150 478 158 474" stroke="#FFFFFF" stroke-width="48"/>
+    <path d="M124 440C104 466 104 492 132 486C140 484 150 478 158 474" stroke="#0A0A0A" stroke-width="34"/>
+    <path d="M116 462C116 472 122 478 134 476" stroke="#FFFFFF" stroke-width="4"/>
+
+    <g transform="translate(190 460) rotate(-4)">
+      <!-- mug handle -->
+      <path d="M32-12C58-14 60 22 32 20" stroke="#FFFFFF" stroke-width="18"/>
+      <path d="M32-12C58-14 60 22 32 20" stroke="#0A0A0A" stroke-width="7"/>
+      <!-- mug body -->
+      <path d="M-34-28C-34-36-30-38-24-38L24-38C30-38 34-36 34-28L30 24C28 38 16 46 0 46C-16 46-28 38-30 24Z" fill="#FFFFFF"/>
+      <!-- coffee -->
+      <ellipse cx="0" cy="-32" rx="27" ry="6" fill="#0A0A0A" stroke-width="4"/>
+      <!-- code decal -->
+      <path d="M8 5L1 12 8 19M20 5L27 12 20 19M17 3L11 21" stroke-width="4.2"/>
+      <!-- steam -->
+      <path d="M-16-52C-24-62-8-70-16-84M0-54C-8-64 8-72 0-88M16-52C8-62 24-70 16-82" stroke="#FFFFFF" stroke-width="4.5"/>
+      <!-- gripping fingers and palm -->
+      <path d="M-50 2H-10M-50 17H-8M-48 32H-12" stroke-width="15"/>
+      <path d="M-50 2H-10M-50 17H-8M-48 32H-12" stroke="#FFFFFF" stroke-width="8"/>
+      <ellipse cx="-50" cy="17" rx="14" ry="27" fill="#FFFFFF" stroke-width="5.5"/>
+    </g>
+
+    <!-- ==================== HEAD ==================== -->
+
+    <!-- headphone band (drawn before head so hair tucks under it) -->
+    <path d="M172 198C164 120 206 78 265 78C324 78 366 120 358 198L336 198C342 132 310 104 265 104C220 104 188 132 194 198Z" fill="#FFFFFF"/>
+
+    <!-- face -->
+    <ellipse cx="265" cy="206" rx="80" ry="84" fill="#FFFFFF"/>
+    <!-- hair halo against the ink circle -->
+    <path d="M185 220C164 156 204 104 268 102C336 100 374 156 350 224C344 196 326 170 298 160C266 150 230 164 206 190C198 198 190 210 185 220Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16"/>
+    <!-- hair -->
+    <path d="M185 220C164 156 204 104 268 102C336 100 374 156 350 224C344 196 326 170 298 160C266 150 230 164 206 190C198 198 190 210 185 220Z" fill="#0A0A0A"/>
+    <path d="M282 112C320 126 336 154 330 184C320 158 300 142 270 140C272 130 276 120 282 112Z" fill="#0A0A0A"/>
+    <path d="M314 160C324 170 328 182 324 194C334 184 336 170 330 154Z" fill="#0A0A0A"/>
+    <path d="M222 132C244 116 274 112 300 122" stroke="#FFFFFF" stroke-width="4.5"/>
+    <path d="M318 140C330 152 338 168 342 184" stroke="#FFFFFF" stroke-width="4"/>
+
+    <!-- face details -->
+    <path d="M222 188C232 181 246 181 258 186M272 186C284 180 300 181 310 189" stroke-width="6"/>
+    <circle cx="234" cy="214" r="28" fill="#FFFFFF"/>
+    <circle cx="296" cy="214" r="28" fill="#FFFFFF"/>
+    <path d="M262 212C264 207 267 207 269 212M206 211L186 204M324 211L344 204" stroke-width="5.5"/>
+    <path d="M246 199L254 191M308 199L316 191" stroke-width="3.5"/>
+    <circle cx="236" cy="217" r="6" fill="#0A0A0A" stroke="none"/>
+    <circle cx="294" cy="217" r="6" fill="#0A0A0A" stroke="none"/>
+    <circle cx="238" cy="214.5" r="2.2" fill="#FFFFFF" stroke="none"/>
+    <circle cx="296" cy="214.5" r="2.2" fill="#FFFFFF" stroke="none"/>
+    <path d="M265 226C260 240 255 247 263 251C269 253 274 250 274 246" stroke-width="5.5"/>
+    <path d="M230 263C246 285 288 285 304 261" stroke-width="6"/>
+    <path d="M226 258C223 261 222 265 224 269M308 256C312 259 313 263 311 267" stroke-width="5"/>
+
+    <!-- headphone ear cups -->
+    <rect x="156" y="172" width="42" height="78" rx="20" fill="#FFFFFF"/>
+    <ellipse cx="177" cy="211" rx="9" ry="23" fill="#0A0A0A" stroke="none"/>
+    <rect x="332" y="172" width="42" height="78" rx="20" fill="#FFFFFF"/>
+    <ellipse cx="353" cy="211" rx="9" ry="23" fill="#0A0A0A" stroke="none"/>
+
+    <!-- right arm: waving sleeve + hand -->
+    <path d="M398 442C420 408 434 356 444 302" stroke="#FFFFFF" stroke-width="48"/>
+    <path d="M398 442C420 408 434 356 444 302" stroke="#0A0A0A" stroke-width="36"/>
+    <path d="M414 420C428 390 438 350 444 318" stroke="#FFFFFF" stroke-width="4"/>
+
+    <g transform="translate(452 288) rotate(14)">
+      <!-- fingers -->
+      <path d="M-16-8V-46M-5.5-8V-57M5.5-8V-55M16-8V-43" stroke-width="14"/>
+      <path d="M-16-8V-46M-5.5-8V-57M5.5-8V-55M16-8V-43" stroke="#FFFFFF" stroke-width="7.5"/>
+      <!-- thumb -->
+      <path d="M-16-10L-36-22" stroke-width="14"/>
+      <path d="M-16-10L-36-22" stroke="#FFFFFF" stroke-width="7.5"/>
+      <!-- cuff -->
+      <rect x="-27" y="-8" width="54" height="28" rx="11" fill="#FFFFFF"/>
+      <!-- palm -->
+      <rect x="-24" y="-36" width="48" height="42" rx="17" fill="#FFFFFF"/>
+    </g>
+    <path d="M494 238C502 228 508 216 510 204M488 266C496 260 502 252 506 242" stroke-width="5"/>
+
+    <!-- sparkles outside the ink circle -->
+    <g fill="#0A0A0A" stroke="none">
+      <use href="#aboutSpark" transform="translate(456 76) scale(1)"/>
+      <use href="#aboutSpark" transform="translate(478 366) scale(0.75)"/>
+      <use href="#aboutSpark" transform="translate(44 228) scale(0.8)"/>
+      <use href="#aboutSpark" transform="translate(486 442) scale(0.62)"/>
+      <circle cx="436" cy="102" r="3"/><circle cx="452" cy="102" r="3"/><circle cx="468" cy="102" r="3"/>
+      <circle cx="436" cy="118" r="3"/><circle cx="452" cy="118" r="3"/><circle cx="468" cy="118" r="3"/>
+      <circle cx="436" cy="134" r="3"/><circle cx="452" cy="134" r="3"/><circle cx="468" cy="134" r="3"/>
+    </g>
+    <path d="M486 150v16M478 158h16M22 190v14M15 197h14" stroke-width="4.5"/>
+  </g>
+</svg>

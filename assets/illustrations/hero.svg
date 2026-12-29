@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Karthikeyan launching full-stack ideas</title>
+  <desc id="heroDesc">Black and white hand-drawn ink illustration of a smiling developer with glasses riding inside a rocket that soars diagonally past a browser code window, a ringed planet, a database stack and a puff of exhaust smoke.</desc>
+  <defs>
+    <filter id="heroInk" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="9" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <path id="heroSpark" d="M0-16C2.2-4.5 4.5-2.2 16 0 4.5 2.2 2.2 4.5 0 16-2.2 4.5-4.5 2.2-16 0-4.5-2.2-2.2-4.5 0-16Z"/>
+    <path id="heroBody" d="M-60-92H60V66C60 102 42 130 0 130C-42 130-60 102-60 66Z"/>
+    <clipPath id="heroBodyClip"><use href="#heroBody"/></clipPath>
+    <clipPath id="heroFaceClip"><ellipse cx="0" cy="-20" rx="29" ry="31"/></clipPath>
+  </defs>
+
+  <g filter="url(#heroInk)" stroke="#0A0A0A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+
+    <!-- dotted launch orbit -->
+    <circle cx="424" cy="306" r="252" stroke-width="4.5" stroke-dasharray="0.1 16"/>
+
+    <!-- floating browser / code window -->
+    <g transform="translate(40 62) rotate(-5 112 82)">
+      <rect x="0" y="0" width="224" height="164" rx="18" fill="#FFFFFF"/>
+      <path d="M18 0H206A18 18 0 0 1 224 18V42H0V18A18 18 0 0 1 18 0Z" fill="#0A0A0A"/>
+      <circle cx="28" cy="21" r="4" fill="#FFFFFF" stroke="none"/>
+      <circle cx="45" cy="21" r="4" fill="#FFFFFF" stroke="none"/>
+      <circle cx="62" cy="21" r="4" fill="#FFFFFF" stroke="none"/>
+      <rect x="92" y="12" width="112" height="18" rx="9" stroke="#FFFFFF" stroke-width="3.5"/>
+      <path d="M104 21h40" stroke="#FFFFFF" stroke-width="3.5"/>
+      <!-- code lines -->
+      <path d="M26 74l13 10-13 10" stroke-width="5"/>
+      <path d="M52 84h62" stroke-width="5"/>
+      <path d="M126 84h28" stroke-width="5"/>
+      <circle cx="146" cy="64" r="6" fill="#0A0A0A" stroke="none"/>
+      <path d="M46 110h74" stroke-width="5"/>
+      <path d="M132 110h34" stroke-width="5"/>
+      <path d="M46 134h48" stroke-width="5"/>
+      <path d="M104 134h20" stroke-width="5"/>
+      <!-- cursor -->
+      <path d="M182 96v34l9-9 7 15 8-4-7-14 12-1Z" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="3.5"/>
+      <!-- deploy badge -->
+      <circle cx="206" cy="152" r="26" fill="#FFFFFF"/>
+      <circle cx="206" cy="152" r="19" fill="#0A0A0A"/>
+      <path d="M197 152l7 8 12-15" stroke="#FFFFFF" stroke-width="5"/>
+    </g>
+
+    <!-- ringed planet -->
+    <g transform="translate(694 114) rotate(-18)">
+      <circle cx="0" cy="0" r="34" fill="#FFFFFF"/>
+      <circle cx="-10" cy="-8" r="7" stroke-width="4"/>
+      <circle cx="11" cy="11" r="8" stroke-width="4"/>
+      <circle cx="-10" cy="-8" r="2.2" fill="#0A0A0A" stroke="none"/>
+      <circle cx="11" cy="11" r="2.6" fill="#0A0A0A" stroke="none"/>
+      <ellipse cx="0" cy="0" rx="64" ry="17" stroke="#FFFFFF" stroke-width="15"/>
+      <ellipse cx="0" cy="0" rx="64" ry="17" stroke-width="5.5"/>
+    </g>
+
+    <!-- database stack -->
+    <g transform="translate(616 382) rotate(4 60 64)">
+      <path d="M-64 0V108C-64 120-35 130 0 130C35 130 64 120 64 108V0Z" fill="#FFFFFF"/>
+      <ellipse cx="0" cy="0" rx="64" ry="19" fill="#0A0A0A"/>
+      <path d="M-46-2C-34 5-18 8 0 8C18 8 36 5 48-2" stroke="#FFFFFF" stroke-width="4"/>
+      <path d="M-64 38C-64 50-35 60 0 60C35 60 64 50 64 38" stroke-width="5.5"/>
+      <path d="M-64 76C-64 88-35 98 0 98C35 98 64 88 64 76" stroke-width="5.5"/>
+      <circle cx="42" cy="21" r="5" fill="#0A0A0A" stroke="none"/>
+      <circle cx="42" cy="59" r="5" fill="#0A0A0A" stroke="none"/>
+      <circle cx="42" cy="97" r="5" fill="#0A0A0A" stroke="none"/>
+      <path d="M-38 21h34M-38 59h34M-38 97h34" stroke-width="4.5"/>
+    </g>
+
+    <!-- rocket -->
+    <g transform="translate(424 306) rotate(36)">
+      <!-- flame -->
+      <path d="M-40 158C-76 204-40 236-4 296C20 238 68 206 40 158C20 178-20 178-40 158Z" fill="#0A0A0A"/>
+      <path d="M-28 168C-48 200-26 228 0 264C22 228 46 200 28 168C14 180-14 180-28 168Z" fill="#FFFFFF" stroke="none"/>
+      <path d="M-13 176C-22 196-8 212 0 234C8 212 22 196 13 176C6 182-6 182-13 176Z" fill="#0A0A0A" stroke="none"/>
+      <circle cx="-10" cy="312" r="4.5" fill="#0A0A0A" stroke="none"/>
+      <circle cx="16" cy="306" r="3.5" fill="#0A0A0A" stroke="none"/>
+
+      <!-- fins -->
+      <path d="M-58 60C-78 86-94 116-104 146L-58 126Z" fill="#0A0A0A"/>
+      <path d="M-88 134C-82 116-74 99-66 85" stroke="#FFFFFF" stroke-width="4"/>
+      <path d="M58 60C78 86 94 116 104 146L58 126Z" fill="#0A0A0A"/>
+      <path d="M88 134C82 116 74 99 66 85" stroke="#FFFFFF" stroke-width="4"/>
+
+      <!-- nozzle -->
+      <path d="M-34 126H34L48 158H-48Z" fill="#0A0A0A"/>
+      <path d="M-26 144H26" stroke="#FFFFFF" stroke-width="4"/>
+
+      <!-- body -->
+      <use href="#heroBody" fill="#FFFFFF"/>
+      <g clip-path="url(#heroBodyClip)">
+        <rect x="-64" y="64" width="128" height="70" fill="#0A0A0A" stroke="none"/>
+        <path d="M-56 84C-28 96 28 96 56 84" stroke="#FFFFFF" stroke-width="5"/>
+        <circle cx="-22" cy="108" r="4" fill="#FFFFFF" stroke="none"/>
+        <circle cx="0" cy="111" r="4" fill="#FFFFFF" stroke="none"/>
+        <circle cx="22" cy="108" r="4" fill="#FFFFFF" stroke="none"/>
+      </g>
+
+      <!-- nose cone -->
+      <path d="M0-206C30-166 58-132 58-92H-58C-58-132-30-166 0-206Z" fill="#0A0A0A"/>
+      <path d="M-34-118C-26-140-14-158 0-176" stroke="#FFFFFF" stroke-width="5"/>
+
+      <!-- porthole -->
+      <circle cx="0" cy="-26" r="54" fill="#0A0A0A"/>
+      <circle cx="0" cy="-26" r="41" fill="#FFFFFF" stroke-width="4.5"/>
+      <path d="M-38-62A53 53 0 0 1-12-78" stroke="#FFFFFF" stroke-width="4.5"/>
+
+      <!-- developer inside the porthole -->
+      <ellipse cx="0" cy="-20" rx="29" ry="31" fill="#FFFFFF" stroke-width="4.5"/>
+      <g clip-path="url(#heroFaceClip)">
+        <path d="M-31-22C-34-42-20-54 0-51C20-56 36-42 32-20C27-30 18-36 10-36C2-40-12-39-20-35C-25-32-28-27-31-22Z" fill="#0A0A0A"/>
+        <path d="M9-38C17-36 23-31 28-24C21-25 13-29 6-33Z" fill="#0A0A0A"/>
+        <path d="M-16-42C-8-46 4-46 13-43" stroke="#FFFFFF" stroke-width="3.2"/>
+      </g>
+      <path d="M-18-28.5c4-2 8-2 12 0M6-28.5c4-2 8-2 12 0" stroke-width="2.9"/>
+      <circle cx="-12.5" cy="-14" r="9.8" fill="#FFFFFF" stroke-width="3.8"/>
+      <circle cx="12.5" cy="-14" r="9.8" fill="#FFFFFF" stroke-width="3.8"/>
+      <path d="M-2.7-14C-1-17.5 1-17.5 2.7-14M-22.3-15l-4.5-2M22.3-15l4.5-2" stroke-width="3.4"/>
+      <circle cx="-12.5" cy="-13.6" r="2.9" fill="#0A0A0A" stroke="none"/>
+      <circle cx="12.5" cy="-13.6" r="2.9" fill="#0A0A0A" stroke="none"/>
+      <path d="M-9-1C-4 6 4 6 9-1" stroke-width="4.2"/>
+
+      <!-- waving arm + hand -->
+      <path d="M43 -46L54 -54" stroke-width="19"/>
+      <path d="M43 -46L54 -54" stroke="#FFFFFF" stroke-width="10.5"/>
+      <g transform="translate(62 -62) rotate(22)">
+        <path d="M-10-4V-25M-3.3-4V-31M3.3-4V-31M10-4V-24" stroke-width="11.5"/>
+        <path d="M-10-4V-25M-3.3-4V-31M3.3-4V-31M10-4V-24" stroke="#FFFFFF" stroke-width="5.2"/>
+        <path d="M-12 3L-25-7" stroke-width="11.5"/>
+        <path d="M-12 3L-25-7" stroke="#FFFFFF" stroke-width="5.2"/>
+        <circle cx="0" cy="0" r="14" fill="#FFFFFF" stroke-width="4.5"/>
+      </g>
+      <path d="M86-94C93-100 101-102 108-99M86-70C93-69 99-66 104-61" stroke-width="4"/>
+    </g>
+
+    <!-- exhaust cloud -->
+    <g>
+      <circle cx="160" cy="556" r="25" fill="#FFFFFF"/>
+      <circle cx="112" cy="570" r="15" fill="#FFFFFF"/>
+      <circle cx="74" cy="580" r="9" fill="#FFFFFF"/>
+      <circle cx="205" cy="576" r="18" fill="#FFFFFF"/>
+      <circle cx="244" cy="570" r="12" fill="#FFFFFF"/>
+      <path d="M52 542h26M66 556h16" stroke-width="4.5"/>
+    </g>
+
+    <!-- sparkles and plus marks -->
+    <g fill="#0A0A0A" stroke="none">
+      <use href="#heroSpark" transform="translate(302 76) scale(1.15)"/>
+      <use href="#heroSpark" transform="translate(592 224) scale(0.8)"/>
+      <use href="#heroSpark" transform="translate(742 320) scale(0.85)"/>
+      <use href="#heroSpark" transform="translate(92 330) scale(0.7)"/>
+      <use href="#heroSpark" transform="translate(512 524) scale(0.7)"/>
+      <circle cx="58" cy="270" r="3"/><circle cx="74" cy="270" r="3"/><circle cx="90" cy="270" r="3"/>
+      <circle cx="58" cy="286" r="3"/><circle cx="74" cy="286" r="3"/><circle cx="90" cy="286" r="3"/>
+      <circle cx="58" cy="302" r="3"/><circle cx="74" cy="302" r="3"/><circle cx="90" cy="302" r="3"/>
+    </g>
+    <path d="M120 400v18M111 409h18M548 64v16M540 72h16M770 462v16M762 470h16" stroke-width="4.5"/>
+  </g>
+</svg>
